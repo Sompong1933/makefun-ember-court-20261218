@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Court — a duel of burning cards</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #120b28;
+    display: block;
+    font-family: Georgia, "Times New Roman", serif;
+  }
+  #wrap { width: min(1280px, 100vw); margin: 0 auto; }
+  canvas {
+    display: block; width: 100%; height: auto;
+    border-radius: 12px;
+    box-shadow: 0 24px 80px rgba(0, 0, 0, 0.65);
+  }
+  p {
+    color: rgba(243, 229, 195, 0.72); text-align: center;
+    font-size: 15px; margin: 10px 0 4px;
+  }
+  p b { color: #ffd94d; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <p><b>Ember Court</b> — click a card, then a lane or target. Keys <b>1–7</b> select, <b>Enter</b> plays, <b>E</b> ends your turn, <b>H</b> help, <b>M</b> mute. Beat all three courtiers to take the crown.</p>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
